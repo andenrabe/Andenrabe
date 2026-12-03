@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 256" width="900" height="256" role="img" aria-label="andenrabe — eDEX-UI GitHub Profile">
+  <defs>
+    <pattern id="edexGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00E5FF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cyanGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'Space Mono', 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; }
+      .sans { font-family: 'Space Grotesk', 'Segoe UI', 'Ubuntu', sans-serif; }
+      .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+      .spin-slow { animation: spinSlow 28s linear infinite; transform-origin: 86px 140px; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="900" height="256" rx="4" fill="#080F11"/>
+  <rect width="900" height="256" rx="4" fill="url(#edexGrid)"/>
+
+  <!-- Slim Top Telemetry Bar -->
+  <rect x="0" y="0" width="900" height="34" fill="#0D1516"/>
+  <line x1="0" y1="34" x2="900" y2="34" stroke="#242B2D" stroke-width="1"/>
+  <text x="20" y="21" class="mono" font-size="11.5" font-weight="700" fill="#DCE4E5">github.com/andenrabe</text>
+  <text x="182" y="21" class="mono" font-size="10.5" fill="#849396">// SEC_OPS_PROFILE</text>
+
+  <text x="698" y="21" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#98D0DA" letter-spacing="0.8">OSCP · PNPT · RED TEAM</text>
+  <rect x="716" y="7" width="98" height="20" rx="2" fill="#151D1E" stroke="#10B981" stroke-width="1"/>
+  <circle cx="729" cy="17" r="3" fill="#10B981" class="pulse-dot"/>
+  <text x="738" y="20.5" class="mono" font-size="9.5" font-weight="700" fill="#10B981" letter-spacing="0.8">NODE ONLINE</text>
+  <text x="880" y="20.5" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#00E5FF">L4</text>
+
+  <!-- Main Chamfered Hero Panel -->
+  <polygon points="24,48 884,48 884,230 872,242 16,242 16,56" fill="#0D1516" stroke="#3B494C" stroke-width="1.1"/>
+  <polygon points="24,48 884,48 884,230 872,242 16,242 16,56" fill="url(#sheenGrad)"/>
+
+  <!-- eDEX Corner Brackets -->
+  <path d="M 16 70 L 16 56 L 24 48 L 38 48" fill="none" stroke="#00E5FF" stroke-width="1.8" filter="url(#cyanGlow)"/>
+  <path d="M 862 48 L 884 48 L 884 70" fill="none" stroke="#00E5FF" stroke-width="1.8" filter="url(#cyanGlow)"/>
+  <path d="M 16 220 L 16 242 L 38 242" fill="none" stroke="#00E5FF" stroke-width="1.8" filter="url(#cyanGlow)"/>
+  <path d="M 860 242 L 872 242 L 884 230 L 884 218" fill="none" stroke="#00E5FF" stroke-width="1.8" filter="url(#cyanGlow)"/>
+
+  <!-- Top HUD Metadata -->
+  <text x="36" y="72" class="mono" font-size="10.5" font-weight="700" fill="#849396" letter-spacing="0.8">(01) // SEC_OPS_TERMINAL</text>
+  <text x="864" y="72" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#98D0DA" letter-spacing="0.8">ESPECIALISTA EN CIBERSEGURIDAD &amp; EXPLOIT DEV</text>
+
+  <!-- Center Row: Emblem + Handle (Left) | Quote (Right) -->
+  <g>
+    <circle cx="86" cy="140" r="40" fill="#080F11" stroke="#1E3A40" stroke-width="1.1"/>
+    <circle cx="86" cy="140" r="35.5" fill="none" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="12 6 3 6" class="spin-slow"/>
+    <line x1="86" y1="95" x2="86" y2="103" stroke="#00E5FF" stroke-width="1.3"/>
+    <line x1="86" y1="177" x2="86" y2="185" stroke="#00E5FF" stroke-width="1.3"/>
+    <line x1="41" y1="140" x2="49" y2="140" stroke="#00E5FF" stroke-width="1.3"/>
+    <line x1="123" y1="140" x2="131" y2="140" stroke="#00E5FF" stroke-width="1.3"/>
+    <g transform="translate(86, 140) scale(0.76) translate(-100, -176)">
+      <polygon points="74,196 86,162 102,146 124,148 134,154 118,158 112,172 122,190 100,188 86,204" fill="#11505A" stroke="#00E5FF" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="86,162 102,146 112,172 95,176" fill="#00E5FF" fill-opacity="0.22"/>
+      <polygon points="118,158 134,154 123,161" fill="#00E5FF"/>
+      <circle cx="111" cy="154" r="2.2" fill="#C3F5FF" filter="url(#cyanGlow)"/>
+    </g>
+  </g>
+
+  <text x="144" y="142" class="sans" font-size="42" font-weight="700" fill="#DCE4E5" letter-spacing="-0.5">andenrabe</text>
+  <text x="146" y="166" class="mono" font-size="11" font-weight="700" fill="#00E5FF" letter-spacing="0.9">SYS // KALI-ROLLING · CLEARANCE L4</text>
+
+  <!-- Right Tagline Quote (matching HTML layout) -->
+  <text x="864" y="136" text-anchor="end" class="sans" font-size="13.5" font-style="italic" fill="#BAC9CC">"Auditando sistemas en la sombra</text>
+  <text x="864" y="156" text-anchor="end" class="sans" font-size="13.5" font-style="italic" fill="#BAC9CC">para que los tuyos sigan en pie."</text>
+
+  <!-- Bottom Strip -->
+  <line x1="36" y1="198" x2="864" y2="198" stroke="#242B2D" stroke-width="1"/>
+  <text x="36" y="223" class="mono" font-size="11" font-weight="700" fill="#98D0DA" letter-spacing="0.8">PYTHON  /  GO  /  C  /  BASH  /  RUST</text>
+  <text x="864" y="223" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#849396" letter-spacing="0.8">MADRID / REMOTE  ·  PGP: 0x9F4A...E21C</text>
+</svg>
